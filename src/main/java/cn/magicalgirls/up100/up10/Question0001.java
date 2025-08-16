@@ -55,6 +55,9 @@ public class Question0001 {
         return res;
     }
 
+    /**
+     * copy数组排序。但保存的下标
+     */
     private int[] method2(int[] nums, int target) {
         if (nums.length == 2) {
             return new int[]{0, 1};
